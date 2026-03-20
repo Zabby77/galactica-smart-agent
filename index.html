@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Galactica Smart Agent</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/@solana/web3.js@latest/lib/index.iife.js"></script>
+</head>
+<body>
+
+  <!-- PARALLAX CONTAINER -->
+  <div class="parallax-container">
+    <div class="bg"></div>
+    
+    <!-- LOGO -->
+    <div class="logo">
+      <span class="logo-icon">⚡</span> Galactica
+    </div>
+
+    <!-- HERO -->
+    <h1 class="hero-title">Welcome to Galactica</h1>
+    <h2 class="hero-subtitle">Automate your on-chain finance with AI</h2>
+    <div class="light-streaks"></div>
+
+    <!-- WALLET CARD -->
+    <div class="wallet-layer">
+      <div class="wallet-card">
+        <input id="receiver" placeholder="Receiver Address" />
+        <input id="amount" placeholder="Amount" />
+        <div class="coin-switcher">
+          <button onclick="selectCoin('SOL')" id="solBtn" class="active">SOL</button>
+          <button onclick="selectCoin('ETH')" id="ethBtn">ETH</button>
+          <button onclick="selectCoin('BTC')" id="btcBtn">BTC</button>
+        </div>
+        <h2 id="balance">0 SOL</h2>
+        <button class="connect-btn" onclick="connectWallet()">Connect Wallet</button>
+        <button class="run-btn" onclick="runAgent()">Run AI Agent</button>
+        <button id="autoTxBtn" onclick="toggleAutoTx()">Start Auto AI Agent</button>
+        <p id="status"></p>
+      </div>
+    </div>
+
+    <!-- FLOATING COINS -->
+    <div class="coins-layer">
+      <div class="coin c1">SOL</div>
+      <div class="coin c2">ETH</div>
+      <div class="coin c3">BTC</div>
+    </div>
+
+    <!-- SIGNATURE -->
+    <p class="signature">Built with ⚡ by Zabrang</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
